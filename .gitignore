@@ -1,0 +1,23 @@
+# Secrets
+.env
+backend/.env
+frontend/.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+backend/out.mp3
+
+# Note: backend/translations.*.json is intentionally committed so the German
+# content cache ships with the app (instant, no re-translation cost on deploy).
+
+# Node
+node_modules/
+frontend/dist/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

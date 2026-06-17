@@ -1,0 +1,19 @@
+# Render Blueprint — one web service that builds the frontend and runs the
+# backend (which serves the SPA). Deploy: push to GitHub, then in Render
+# "New + → Blueprint" and point it at this repo. Set the two secret keys in the
+# dashboard (they are sync:false so they are NOT stored in this file).
+services:
+  - type: web
+    name: vion-training
+    env: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: OPENROUTER_API_KEY
+        sync: false
+      - key: ELEVENLABS_API_KEY
+        sync: false
+      # Leave blank so the agent defers to your OpenRouter account "Latency" sort.
+      - key: LLM_PROVIDER_SORT
+        value: ""

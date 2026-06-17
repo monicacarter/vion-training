@@ -1,0 +1,20 @@
+{
+  "_comment": "Persona ID -> ElevenLabs voice_id. Kept OUT of the read-only spreadsheet so the library stays untouched. Values below are ElevenLabs public/default voice ids chosen to roughly match each persona's gender/age; replace with your own cloned/library voices anytime. Any persona without an entry falls back to 'default' (and DEFAULT_VOICE_ID in .env if 'default' is also absent).",
+  "default": "21m00Tcm4TlvDq8ikWAM",
+
+  "P1": "VR6AewLTigWG4xSOukaG",
+  "P2": "21m00Tcm4TlvDq8ikWAM",
+  "P3": "ErXwobaYiN019PkySvjV",
+  "P4": "EXAVITQu4vr4xnSDxMaL",
+  "P5": "pNInz6obpgDQGcFmaJgB",
+  "P6": "TxGEqnHWrfWFTfGW9XjX",
+  "P7": "MF3mGyEYCl7XYWbV9V6O",
+  "P8": "VR6AewLTigWG4xSOukaG",
+  "P9": "yoZ06aMxZJJ28mfd3POQ",
+  "P10": "AZnzlk1XvdvUeBnXmlld",
+  "P11": "pNInz6obpgDQGcFmaJgB",
+  "P12": "ErXwobaYiN019PkySvjV",
+  "P13": "EXAVITQu4vr4xnSDxMaL",
+  "P14": "TxGEqnHWrfWFTfGW9XjX",
+  "P15": "21m00Tcm4TlvDq8ikWAM"
+}
